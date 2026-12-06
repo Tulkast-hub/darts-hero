@@ -265,6 +265,11 @@ article:has(#dt-app) > * {
   flex-wrap: wrap;
 }
 
+@media (max-width: 600px) {
+  .nav-rank-steps {
+    display: none;
+  }
+}
 
 /* --------------------------------------------------
    MOBILE / NARROW HEADER

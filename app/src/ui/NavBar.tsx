@@ -330,7 +330,6 @@ export default function NavBar({
 
   const {
     t,
-    isDesktop,
   } =
     useI18n();
 
@@ -771,7 +770,6 @@ export default function NavBar({
             DESKTOP RANK PROGRESSION
         ------------------------------------------- */}
 
-        {isDesktop && (
           <div className="nav-rank-steps">
             <span
               className="muted small"
@@ -848,7 +846,6 @@ export default function NavBar({
               tier="Diamond"
             />
           </div>
-        )}
       </header>
 
 
