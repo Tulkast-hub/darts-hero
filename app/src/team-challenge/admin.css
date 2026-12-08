@@ -15,3 +15,14 @@
 .tc-admin .tc-team { background: var(--bg); border-left: 5px solid; border-radius: 8px; padding: 14px; display: grid; gap: 10px; }.tc-admin .tc-team ul { margin: 0; padding-left: 24px; }
 .tc-admin .tc-effect { padding: 10px 0; border-bottom: 1px solid var(--muted); }.tc-admin .tc-effect p,.tc-admin .tc-note,.tc-admin .tc-heading p { color: var(--muted); }
 .tc-admin .tc-error,.tc-admin .tc-notice { padding: 12px; border-radius: 8px; border: 1px solid; }.tc-admin .tc-error { border-color: #ef4444; }.tc-admin .tc-notice { border-color: #16a34a; }
+.tc-admin { box-sizing: border-box; width: 100%; max-width: 1100px; margin-inline: auto; }
+.tc-admin .tc-edit { border-top: 1px solid var(--muted); padding-top: 8px; }
+.tc-admin .tc-edit summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+.tc-admin .tc-edit form { margin-top: 10px; }
+.tc-admin .tc-roster { display: grid; gap: 8px; }
+.tc-admin .tc-player { border: 1px solid var(--muted); border-radius: 8px; padding: 10px; display: grid; gap: 8px; }
+.tc-admin .tc-player > button { justify-self: start; }
+.tc-admin .tc-danger { color: #b91c1c; border-color: #ef4444; }
+.tc-admin .tc-effect-card { display: grid; gap: 6px; }
+.tc-admin .tc-check { display: flex; align-items: center; gap: 8px; }
+.tc-admin .tc-check input { min-height: auto; width: 18px; height: 18px; }
