@@ -99,6 +99,16 @@ const router = createHashRouter([
   },
 
   {
+    path: "/team-challenge/admin",
+    element: (
+        <RequireAuth>
+            <ChallengeAdmin />
+        </RequireAuth>
+    ),
+    errorElement: <ErrorPage />,
+},
+
+  {
     path: "/",
     element: (
       <RequireAuth>
@@ -208,10 +218,6 @@ const router = createHashRouter([
       {
         path: "skills-assessment/results",
         element: <SkillsAssessmentResults />,
-      },
-      {
-        path: "team-challenge/admin",
-        element: <ChallengeAdmin />,
       },
     ],
   },
