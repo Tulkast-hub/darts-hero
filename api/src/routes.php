@@ -31,6 +31,8 @@ function route_param(string $method, string $pattern, ?array &$matches = null): 
 }
 /** @var array $config */
 $pdo = db($config);
+// Team Challenge module
+require_once __DIR__ . '/team-challenge/routes.php';
 function json_get(array $row, string $key): array {
   $raw = $row[$key] ?? '{}';
   $arr = json_decode((string)$raw, true);
