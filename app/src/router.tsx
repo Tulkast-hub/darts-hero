@@ -29,6 +29,7 @@ import Assessment170 from "./pages/assessment-games/Assessment170";
 import AssessmentScoring from "./pages/assessment-games/AssessmentScoring";
 import Assessment501 from "./pages/assessment-games/Assessment501";
 import SkillsAssessmentResults from "./pages/assessment-games/SkillsAssessmentResults";
+import ChallengeAdmin from "./team-challenge/ChallengeAdmin";
 
 import Shell from "./shell/Shell";
 import { useAuthStore } from "./auth/useAuthStore";
@@ -207,6 +208,10 @@ const router = createHashRouter([
       {
         path: "skills-assessment/results",
         element: <SkillsAssessmentResults />,
+      },
+      {
+        path: "team-challenge/admin",
+        element: <ChallengeAdmin />,
       },
     ],
   },
